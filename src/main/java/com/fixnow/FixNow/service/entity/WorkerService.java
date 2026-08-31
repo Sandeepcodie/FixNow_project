@@ -88,7 +88,19 @@ public class WorkerService {
     @Column(name = "updated_at", nullable = false)
     private LocalDateTime updatedAt;
 
-    protected WorkerService() {
+    public WorkerService() {
+    }
+
+    public WorkerService(
+            WorkerProfile worker,
+            Service service,
+            BigDecimal price
+    ) {
+        this.worker = worker;
+        this.service = service;
+        this.price = price;
+        this.createdAt = LocalDateTime.now();
+        this.updatedAt = LocalDateTime.now();
     }
 
     // Generate Getters and Setters

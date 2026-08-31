@@ -47,7 +47,8 @@ public class WorkerProfile {
     @Column(name = "updated_at", nullable = false)
     private LocalDateTime updatedAt;
 
-    protected WorkerProfile() {
+    public WorkerProfile(){
+
     }
 
     public List<WorkerService> getWorkerServices() {

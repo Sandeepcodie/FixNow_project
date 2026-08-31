@@ -39,6 +39,11 @@ public class CustomerProfile {
 
     protected CustomerProfile() {
     }
+    public CustomerProfile(User user) {
+        this.user = user;
+        this.createdAt = LocalDateTime.now();
+        this.updatedAt = LocalDateTime.now();
+    }
 
     public Long getId() {
         return id;
@@ -95,6 +100,7 @@ public class CustomerProfile {
     public void setUpdatedAt(LocalDateTime updatedAt) {
         this.updatedAt = updatedAt;
     }
+
 
     // Getters and Setters
 }
